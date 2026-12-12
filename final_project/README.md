@@ -5,8 +5,8 @@ Celine Wu — CSE 163 Final Project
 Repository: [ywu222-ctrl/cse163-microplastics](https://github.com/ywu222-ctrl/cse163-microplastics)
 
 The final program belongs in the repository's `final_project/` folder. The
-earlier EDA files are separate. This folder can also be run as a standalone
-download: start in the directory containing `analysis.py`.
+earlier EDA files are separate. This folder can also be downloaded and run independently.
+start in the directory containing `analysis.py`.
 
 ## Data
 
