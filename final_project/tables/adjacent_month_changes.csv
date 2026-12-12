@@ -1,0 +1,4 @@
+from_month,to_month,sites_increasing,sites_decreasing,sites_unchanged
+2021-01,2021-02,4,4,0
+2021-02,2021-03,6,2,0
+2021-03,2021-04,4,3,1
