@@ -167,5 +167,4 @@ sources, or harm to animals or people.
 Resources include Celine Wu's proposal and EDA, NOAA's workbook and metadata,
 the original de Haan et al. (2022) study listed in the workbook, CSE 163
 course materials and code-quality guide, and the pandas, matplotlib,
-seaborn, NumPy, and SciPy documentation. OpenAI Codex assisted with code,
-tests, interpretation checks, and writing.
+seaborn, NumPy, and SciPy documentation.
