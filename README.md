@@ -1,5 +1,48 @@
 # Analyzing Microplastic Pollution in the Northwestern Mediterranean
 
+## Final project report and code
+
+The current Part 3 report and program are in [`final_project/`](final_project/).
+Read [`final_project/report.pdf`](final_project/report.pdf) for the final results.
+The earlier EDA files below are retained as the Part 2 archive.
+
+### Run the final version
+
+Use Python 3.12. Download or clone this repository, then open a terminal in
+`cse163-microplastics/final_project`:
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python analysis.py
+python testing.py
+python -m flake8 data_processing.py analysis.py testing.py
+```
+
+On Windows, create the environment with `py -3.12 -m venv .venv` and activate
+it using `.venv\Scripts\activate`. A standalone ZIP can also be run from the
+folder containing `analysis.py`.
+
+The unchanged data workbook is already in `final_project/data/`. No path edits
+are needed. The final program produces 23 CSV tables and 7 figures. Tests
+should print `All 27 tests passed.` The month permutation uses seed 163 and
+9,999 resamples; its p-value is conditional on unverified assumptions.
+
+### Final Python modules
+
+- `final_project/data_processing.py`: read and check data, assign site labels,
+  select shared months, and compute grouped summaries and month changes.
+- `final_project/analysis.py`: run the analysis, rankings, statistical checks,
+  sensitivity comparisons, and figure/table exports.
+- `final_project/testing.py`: 27 tests with small, hand-checkable examples.
+
+The final folder's [`README.md`](final_project/README.md) describes the data,
+exact tested dependencies, all files, and the meaning of the outputs.
+OpenAI Codex assisted with final code, tests, interpretation checks, and writing.
+
+## Earlier EDA archive
+
 CSE 163 Part 2 EDA. Author: Celine Wu.
 
 Public repository:
